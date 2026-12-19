@@ -8,3 +8,5 @@ __pycache__/
 .vscode/
 local.properties
 *.iml
+
+java_error.txt
