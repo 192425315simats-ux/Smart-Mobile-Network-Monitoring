@@ -1,0 +1,27 @@
+{
+    "numeric_features": [
+        "DownloadMbps",
+        "UploadMbps",
+        "LatencyMs",
+        "JitterMs",
+        "ProbeFailurePercent"
+    ],
+    "numeric_medians": [
+        0.001,
+        0.0014,
+        142.0,
+        91.0,
+        0.0
+    ],
+    "network_categories": [
+        "Offline",
+        "Wi-Fi"
+    ],
+    "network_default": "Wi-Fi",
+    "classes": [
+        "Fair",
+        "Good",
+        "Poor"
+    ],
+    "input_size": 7
+}

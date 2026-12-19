@@ -1,0 +1,24 @@
+SMART MOBILE NETWORK MONITORING SYSTEM
+RANDOM FOREST QoS CLASSIFICATION REPORT
+
+Total records: 99
+Training records: 79
+Testing records: 20
+
+Accuracy: 95.00%
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        Fair       1.00      0.91      0.95        11
+        Good       1.00      1.00      1.00         3
+        Poor       0.86      1.00      0.92         6
+
+    accuracy                           0.95        20
+   macro avg       0.95      0.97      0.96        20
+weighted avg       0.96      0.95      0.95        20
+
+Confusion Matrix:
+[[ 3  0  0]
+ [ 0 10  1]
+ [ 0  0  6]]

@@ -1,0 +1,10 @@
+.gradle/
+**/build/
+.venv_ml/
+venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+local.properties
+*.iml
